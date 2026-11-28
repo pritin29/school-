@@ -1,7 +1,7 @@
 import sqlite3
 import pytest
 import app
-app_module = app
+# Теперь в тестах везде, где было app_module.что_то(), пиши app.что_то()
 import seed as seed_module
 
 

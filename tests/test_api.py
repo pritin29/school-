@@ -1,6 +1,7 @@
 import sqlite3
 import pytest
-import app_module
+import app
+app_module = app
 import seed as seed_module
 
 

@@ -1,3 +1,4 @@
+import app as app_module
 import sqlite3
 import pytest
 import app
